@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MTSS.Domain\MTSS.Domain.csproj" />
+    <ProjectReference Include="..\MTSS.Application\MTSS.Application.csproj" />
+    <ProjectReference Include="..\MTSS.Infrastructure\MTSS.Infrastructure.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Serilog.AspNetCore" />
+  </ItemGroup>
+</Project>

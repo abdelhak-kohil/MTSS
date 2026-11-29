@@ -1,0 +1,50 @@
+# .NET / C#
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/playwright-report/
+frontend/test-results/
+npm-debug.log*
+
+# Secrets & local overrides (NEVER commit)
+.env
+.env.local
+infra/.env
+appsettings.Local.json
+appsettings.Development.Local.json
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+infra/nginx/certs/
+
+# Backups & heavy offline GIS tiles
+*.sql.gz
+*.dump
+gis/tiles/*.mbtiles
+gis/tiles/*.pmtiles
+gis/cesium_assets/terrain/
+mtss-*-offline.tar.gz
+
+# OS / IDE / Office lock files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*.log
+~$*
+*.tsbuildinfo

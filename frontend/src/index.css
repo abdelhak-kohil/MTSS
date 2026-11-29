@@ -1,0 +1,123 @@
+:root {
+  --mtss-navy: #1b365d;
+  --mtss-steel: #2c5282;
+  --mtss-bg: #f1f5f9;
+  --mtss-surface: #ffffff;
+  --mtss-border: #cbd5e1;
+  --mtss-text: #0f172a;
+  --mtss-muted: #475569;
+  --mtss-ok: #15803d;
+  --mtss-warn: #b45309;
+  --mtss-danger: #b91c1c;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  color: var(--mtss-text);
+  background: var(--mtss-bg);
+}
+
+.classification-banner {
+  width: 100%;
+  padding: 6px 16px;
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #ffffff;
+  background: var(--mtss-navy);
+  user-select: none;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background: var(--mtss-surface);
+  border-bottom: 1px solid var(--mtss-border);
+}
+
+.app-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  color: var(--mtss-navy);
+}
+
+.app-body {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  flex: 1;
+}
+
+.app-sidebar {
+  background: var(--mtss-surface);
+  border-right: 1px solid var(--mtss-border);
+  padding: 16px 12px;
+}
+
+.app-sidebar nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.app-sidebar a {
+  display: block;
+  padding: 8px 10px;
+  border-radius: 6px;
+  color: var(--mtss-text);
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+
+.app-sidebar a:hover,
+.app-sidebar a.active {
+  background: #e2e8f0;
+  color: var(--mtss-navy);
+  font-weight: 600;
+}
+
+.app-main {
+  padding: 20px 24px;
+}
+
+.card {
+  background: var(--mtss-surface);
+  border: 1px solid var(--mtss-border);
+  border-radius: 8px;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+}
+
+.status-pill {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: #dcfce7;
+  color: var(--mtss-ok);
+}

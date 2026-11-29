@@ -1,0 +1,39 @@
+name: MTSS CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  backend-quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Restore locked NuGet packages
+        run: dotnet restore backend/MTSS.sln --locked-mode
+      - name: Format check
+        run: dotnet format backend/MTSS.sln --verify-no-changes
+      - name: Build strict
+        run: dotnet build backend/MTSS.sln -c Release --no-restore
+      - name: Run xUnit tests
+        run: dotnet test backend/MTSS.sln -c Release --no-build --collect:"XPlat Code Coverage"
+
+  frontend-quality:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run test
+      - run: npm run build

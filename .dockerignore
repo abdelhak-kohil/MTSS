@@ -1,0 +1,11 @@
+.git/
+docs/
+**/bin/
+**/obj/
+**/node_modules/
+frontend/dist/
+infra/.env
+infra/nginx/certs/
+*.docx
+*.sql.gz
+*.dump

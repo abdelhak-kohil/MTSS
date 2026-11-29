@@ -1,0 +1,45 @@
+{
+  "type": "FeatureCollection",
+  "name": "mtss_demo_theatre",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "ZONE-NORD",
+        "name": "Secteur d'exercice Nord (Fictif)",
+        "category": "sector",
+        "organization": "GRP-NORD"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[2.05, 48.85], [2.95, 48.85], [2.95, 49.18], [2.05, 49.18], [2.05, 48.85]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "CORR-LOG-01",
+        "name": "Corridor logistique principal Est-Ouest",
+        "category": "corridor",
+        "organization": "BASE-LOG"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[2.10, 48.72], [2.50, 48.78], [2.90, 48.80]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "PC-THEATRE",
+        "name": "Poste de Commandement de Theatre (Fictif)",
+        "category": "hq",
+        "organization": "CMD-THEATRE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [2.45, 48.82]
+      }
+    }
+  ]
+}
