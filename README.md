@@ -1,4 +1,4 @@
-# MTSS — Military Training Simulation System
+# MTSS —  Training Simulation System
 
 **Système de simulation et d'entraînement à la planification opérationnelle et à la coordination (CAX / CPX)**
 
